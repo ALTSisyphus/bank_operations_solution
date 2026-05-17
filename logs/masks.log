@@ -1,0 +1,21 @@
+2026-05-17 13:58:07,451 - masks - DEBUG - Masking card number of length 16
+2026-05-17 13:58:07,452 - masks - DEBUG - Masked card number result ends with 6361
+2026-05-17 13:58:07,452 - masks - DEBUG - Masking card number of length 16
+2026-05-17 13:58:07,452 - masks - DEBUG - Masked card number result ends with 5199
+2026-05-17 13:58:07,452 - masks - ERROR - Card number too short to mask: length=0
+2026-05-17 13:58:07,452 - masks - ERROR - Card number too short to mask: length=4
+2026-05-17 13:58:07,454 - masks - DEBUG - Masking account number of length 20
+2026-05-17 13:58:07,454 - masks - DEBUG - Masked account ends with 4305
+2026-05-17 13:58:07,454 - masks - DEBUG - Masking account number of length 20
+2026-05-17 13:58:07,454 - masks - DEBUG - Masked account ends with 9589
+2026-05-17 13:58:07,454 - masks - ERROR - Empty account number provided
+2026-05-17 13:58:07,454 - masks - ERROR - Account number too short to mask: length=3
+2026-05-17 13:58:07,475 - masks - DEBUG - Masking card number of length 16
+2026-05-17 13:58:07,475 - masks - DEBUG - Masked card number result ends with 6361
+2026-05-17 13:58:07,476 - masks - DEBUG - Masking card number of length 16
+2026-05-17 13:58:07,476 - masks - DEBUG - Masked card number result ends with 5199
+2026-05-17 13:58:07,476 - masks - DEBUG - Masking account number of length 20
+2026-05-17 13:58:07,476 - masks - DEBUG - Masked account ends with 4305
+2026-05-17 13:58:07,476 - masks - ERROR - Account number too short to mask: length=3
+2026-05-17 13:58:07,476 - masks - DEBUG - Masking card number of length 16
+2026-05-17 13:58:07,476 - masks - DEBUG - Masked card number result ends with 3456

@@ -1,0 +1,3 @@
+2026-05-17 13:58:07,468 - utils - DEBUG - read_json_file called with path=/tmp/pytest-of-penguinux/pytest-3/test_read_existing_json0/data.json
+2026-05-17 13:58:07,471 - utils - DEBUG - read_json_file called with path=/tmp/pytest-of-penguinux/pytest-3/test_read_non_list_json0/obj.json
+2026-05-17 13:58:07,473 - utils - DEBUG - read_json_file called with path=/non/existent/file.json
